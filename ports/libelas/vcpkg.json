@@ -1,0 +1,17 @@
+{
+  "name": "libelas",
+  "version-date": "2015-06-30",
+  "description": "Efficient large-scale stereo matching. Optional GPL matcher for mrcal-stereo.",
+  "homepage": "https://www.cvlibs.net/software/libelas/",
+  "license": "GPL-3.0-or-later",
+  "dependencies": [
+    {
+      "name": "vcpkg-cmake",
+      "host": true
+    },
+    {
+      "name": "vcpkg-cmake-config",
+      "host": true
+    }
+  ]
+}
